@@ -1,6 +1,6 @@
 ### [Version 1.0.0](https://www.npmjs.com/package/bali-hsm-proxy/v/1.0.0)
  * This is the initial release of this package. It contains a `bali-digital-notary/v1` compatible hardware security module (HSM) proxy that can discover and communicate with an BLE enabled HSM that uses the Bali Nebula™ security module protocol:
- * `digestBytes()` => `digest`
+ * `digestBytes(bytes)` => `digest`
  * `generateKeys()` => `publicKey`
  * `signBytes(bytes)` => `signature`
  * `validSignature(aPublicKey, signature, bytes)` => `isValid`
