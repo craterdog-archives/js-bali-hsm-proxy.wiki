@@ -1,3 +1,6 @@
+### [Version 1.0.2](https://www.npmjs.com/package/bali-hsm-proxy/v/1.0.2)
+ * Updated the dependencies to the latest version of the `bali-component-framework`.
+
 ### [Version 1.0.1](https://www.npmjs.com/package/bali-hsm-proxy/v/1.0.1)
  * Updated the testing dependencies on the latest version of the `bali-digital-notary`.
 
