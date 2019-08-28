@@ -1,3 +1,7 @@
+### [Version 1.0.3](https://www.npmjs.com/package/bali-hsm-proxy/v/1.0.3)
+ * Updated the dependencies to version `1.14.0` of the `bali-component-framework`.
+ * Added a description of the HSM state machine and remote protocol to the `README.md` file.
+
 ### [Version 1.0.2](https://www.npmjs.com/package/bali-hsm-proxy/v/1.0.2)
  * Updated the dependencies to the latest version of the `bali-component-framework`.
 
