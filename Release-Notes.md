@@ -1,25 +1,14 @@
-### [Version 1.0.5](https://www.npmjs.com/package/bali-hsm-proxy/v/1.0.5)
- * Updated the dependencies to version `1.15.0` of the `bali-component-framework`.
- * 
+![Logo](docs/images/CraterDogLogo.png)
 
-### [Version 1.0.4](https://www.npmjs.com/package/bali-hsm-proxy/v/1.0.4)
- * Fixed a problem in the `README.md` file.
+### [Version 2.0.0](https://www.npmjs.com/package/bali-hsm-proxy/v/2.0.0)
+ * This is the first release of `v2` of the HSM proxy library. The library is ready for
+general use.
+ * It's public interfaces should now be stable, though it is far from bug-free.
+ * From here on out, a minor release (e.g. `v2.x`) should only add new functionality and bug
+fixes, it should not break existing code that uses it.
+ * Each dot release (e.g. `v2.x.y`) will be for urgent bug fixes.
+ * There will be `v2` releases for the rest of the Bali Nebula™ repositories that depend on
+the Bali HSM Proxy™ over the next few months.
 
-### [Version 1.0.3](https://www.npmjs.com/package/bali-hsm-proxy/v/1.0.3)
- * Updated the dependencies to version `1.14.0` of the `bali-component-framework`.
- * Added a description of the HSM state machine and remote protocol to the `README.md` file.
+NOTE: To view the release notes from `v1` of the framework, click [here](V1-Release-Notes).
 
-### [Version 1.0.2](https://www.npmjs.com/package/bali-hsm-proxy/v/1.0.2)
- * Updated the dependencies to the latest version of the `bali-component-framework`.
-
-### [Version 1.0.1](https://www.npmjs.com/package/bali-hsm-proxy/v/1.0.1)
- * Updated the testing dependencies on the latest version of the `bali-digital-notary`.
-
-### [Version 1.0.0](https://www.npmjs.com/package/bali-hsm-proxy/v/1.0.0)
- * This is the initial release of this package. It contains a `bali-digital-notary/v1` compatible hardware security module (HSM) proxy that can discover and communicate with an BLE enabled HSM that uses the Bali Nebula™ security module protocol:
- * `digestBytes(bytes)` => `digest`
- * `generateKeys()` => `publicKey`
- * `signBytes(bytes)` => `signature`
- * `validSignature(aPublicKey, signature, bytes)` => `isValid`
- * `rotateKeys()` => `newPublicKey`
- * `eraseKeys()` => `wasSuccessful`
