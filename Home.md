@@ -1,29 +1,13 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
-### Bali Nebula™ HSM Proxy
-This project defines a JavaScript implementation of the Bali Nebula™ security module interface that acts as a proxy to a BLE based hardware security module. This proxy can be plugged into the digital notary classes for the _Bali Nebula™_.
-
+### Welcome
+You have arrived at version 2 of the _Bali HSM Proxy™_ project. This project implements the client
+side of the low energy bluetooth based protocol used to communicate with a _ArmorD™ Hardware
+Security Module_ (HSM). For a prototype implementation of an ArmorD device click
+[here](https://github.com/craterdog-bali/cpp-bali-hsm-prototype/wiki).
 ![Architecture](docs/images/BaliNebulaArchitecture.png)
 
-_**WARNING**_
-_This project is still in its early stages and the classes and interfaces to the classes are likely to change._
-
-### Quick Links
-For more information on this project click on the following links:
- * [wiki](https://github.com/craterdog-bali/js-bali-hsm-proxy/wiki)
- * [node package](https://www.npmjs.com/package/bali-hsm-proxy)
- * [release notes](https://github.com/craterdog-bali/js-bali-hsm-proxy/wiki/release-notes)
- * [project documentation](https://github.com/craterdog-bali/bali-project-documentation/wiki)
-
-### Getting Started
-To install this NodeJS package, execute the following command:
-```
-npm install bali-hsm-proxy
-```
-Then add the following line to your NodeJS modules:
-```
-const notary = require('bali-hsm-proxy');
-```
+This HSM proxy can be plugged into the digital notary classes that are part of the _Bali Nebula™_.
 
 ### State Machine
 The remote hardware security module (HSM) must implement a simple state machine consisting of the three possible state in which the HSM may be at any given time as well as the transitions between states caused by each type of request.
@@ -183,5 +167,6 @@ The response from this request type has one of the following forms:
  * **Successful**:`0x00` (`false`) or `0x01` (`true`)
  * **Failed**:`0xFF`
 
-### Contributing
-Project contributors are always welcome. Create a [fork](https://github.com/craterdog-bali/js-bali-hsm-proxy) of the project and add cool new things to the framework. When you are ready to contribute the changes create a subsequent ["pull request"](https://help.github.com/articles/about-pull-requests/). Any questions and comments can be sent to craterdog@gmail.com.
+### In Summary
+To dive in deeper on the parts of the framework that interest you most, click on links listed in
+the side bar in the upper right corner [↗️](Home) of this page.
