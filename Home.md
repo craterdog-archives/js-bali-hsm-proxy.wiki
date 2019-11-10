@@ -2,14 +2,19 @@
 
 ### Welcome
 You have arrived at version 2 of the _Bali HSM Proxy™_ project. This project implements the client
-side of the low energy bluetooth based protocol used to communicate with a _Crater Dog Technologies™_
+side of the [low energy bluetooth](https://www.bluetooth.com/bluetooth-technology/radio-versions/)
+based protocol used to communicate with a _Crater Dog Technologies™_
 [hardware security module](https://en.wikipedia.org/wiki/Hardware_security_module) (HSM) code named
-ArmorD™. For a prototype implementation of an ArmorD device click
-[here](https://github.com/craterdog-bali/cpp-bali-hsm-prototype/wiki).  The following diagram shows
-how both components fit into the larger _Bali Nebula™_ architecture.
+ArmorD™. To learn about a prototype implementation of an ArmorD device click
+[here](https://github.com/craterdog-bali/cpp-bali-hsm-prototype/wiki).
+
+The following diagram shows how both components fit into the larger
+[Bali Nebula™](https://github.com/craterdog-bali/js-bali-nebula-api) architecture.
 ![Architecture](docs/images/BaliNebulaArchitecture.png)
 
-This HSM proxy can be plugged into the digital notary component of the architecture.
+The HSM proxy implements the _Bali Crypto Interface_ and can be plugged into the
+[Bali Digital Notary™](https://github.com/craterdog-bali/js-bali-digital-notary/wiki) component of
+the architecture.
 
 ### Overview
 [Public-private key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography) is used by
@@ -34,18 +39,18 @@ compromised.  In fact, **the private key is never actually stored anywhere**.  A
 **public** key is available to anyone and can be used to validate the digital signature that was
 created using the private key.
 
-### Cryptographic Operations
-The Bali HSM Proxy™ communicates with the ArmorD™ device to provide the following simple low level
-cryptographic operations that can be used to construct a multitude of higher level security
+### Cryptographic Interface
+The Bali HSM Proxy™ communicates with the remote ArmorD™ device to provide the following simple low
+level cryptographic operations that can be used to construct a multitude of higher level security
 applications:
- * **generateKeys** - generates a new public-private key pair and returns the public key
- * **rotateKeys** - replaces the existing public-private key pair with a new one and returns the
+ * _generateKeys_ - generates a new public-private key pair and returns the public key
+ * _rotateKeys_ - replaces the existing public-private key pair with a new one and returns the
 new public key
- * **eraseKeys** - erases any existing key pair
- * **digestBytes** - returns a SHA512 digital digest for a specified array of bytes
- * **signBytes** - uses the private key to generate a digital signature for a specified array of
+ * _eraseKeys_ - erases any existing key pair
+ * _digestBytes_ - returns a SHA512 digital digest for a specified array of bytes
+ * _signBytes_ - uses the private key to generate a digital signature for a specified array of
 bytes and returns the signature
- * **validSignature?** - checks to see whether or not a specified array of bytes and a digital
+ * _validSignature?_ - checks to see whether or not a specified array of bytes and a digital
 signature of those bytes was generated using the private key associated with a specified public
 key
 
