@@ -1,3 +1,5 @@
+![Logo](docs/images/CraterDogLogo.png)
+
 ### [Version 1.0.5](https://www.npmjs.com/package/bali-hsm-proxy/v/1.0.5)
  * Updated the dependencies to version `1.15.0` of the `bali-component-framework`.
  * 
