@@ -1,5 +1,9 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
+### [Version 2.1.0](https://www.npmjs.com/package/bali-hsm-proxy/v/2.1.0)
+ * Simplified the BLE functions which wrap the callbacks in promises.
+ * Added better logging statements.
+
 ### [Version 2.0.0](https://www.npmjs.com/package/bali-hsm-proxy/v/2.0.0)
  * This is the first release of `v2` of the HSM proxy library. The library is ready for
 general use.
