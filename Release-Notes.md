@@ -1,5 +1,8 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
+### [Version 2.1.1](https://www.npmjs.com/package/bali-hsm-proxy/v/2.1.1)
+ * Updated the dependencies with latest bug fixes from the Bali projects.
+
 ### [Version 2.1.0](https://www.npmjs.com/package/bali-hsm-proxy/v/2.1.0)
  * Simplified the BLE functions which wrap the callbacks in promises.
  * Added better logging statements.
