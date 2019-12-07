@@ -1,5 +1,10 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
+### [Version 2.2.0](https://www.npmjs.com/package/bali-hsm-proxy/v/2.2.0)
+ * Added support to the digital notary that includes an `$account` attribute in each notarized document.
+ * Extended the number of retries when the HSM is not detected to five with 0, 1, 2, 3, and 4 second
+wait times before retrying.
+
 ### [Version 2.1.1](https://www.npmjs.com/package/bali-hsm-proxy/v/2.1.1)
  * Updated the dependencies with latest bug fixes from the Bali projects.
 
