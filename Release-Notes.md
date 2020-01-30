@@ -1,5 +1,8 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
+### [Version 2.4.0](https://www.npmjs.com/package/bali-hsm-proxy/v/2.4.0)
+ * Updated dependencies to use the latest `bali-digital-notary` package.
+
 ### [Version 2.3.1](https://www.npmjs.com/package/bali-hsm-proxy/v/2.3.1)
  * Updated dependencies to use the latest `bali-component-framework` package.
 
