@@ -1,4 +1,4 @@
-![Logo](docs/images/CraterDogLogo.png)
+<img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### [Version 2.4.0](https://www.npmjs.com/package/bali-hsm-proxy/v/2.4.0)
  * Updated dependencies to use the latest `bali-digital-notary` package.
