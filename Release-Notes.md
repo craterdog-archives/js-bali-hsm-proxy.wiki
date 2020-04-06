@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.4.4](https://www.npmjs.com/package/bali-hsm-proxy/v/2.4.4)
+ * Updated dependencies to use the latest `bali-digital-notary` package.
+
 ### [Version 2.4.3](https://www.npmjs.com/package/bali-hsm-proxy/v/2.4.3)
  * Updated dependencies to use the latest `bali-digital-notary` package.
 
